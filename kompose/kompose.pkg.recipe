@@ -63,8 +63,6 @@
               <string>%RECIPE_CACHE_DIR%</string>
               <key>id</key>
               <string>io.kubernetes.pkg.kompose</string>
-              <key>options</key>
-              <string>purge_ds_store</string>
               <key>version</key>
               <string>%version%</string>
               <key>chown</key>

@@ -76,8 +76,6 @@
               <string>%RECIPE_CACHE_DIR%</string>
               <key>id</key>
               <string>org.sonarcube.pkg.sonarqubescanner</string>
-              <key>options</key>
-              <string>purge_ds_store</string>
               <key>version</key>
               <string>%version%</string>
               <key>chown</key>

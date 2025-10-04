@@ -72,8 +72,6 @@
               <string>%RECIPE_CACHE_DIR%</string>
               <key>id</key>
               <string>com.objective-see.LuLu</string>
-              <key>options</key>
-              <string>purge_ds_store</string>
               <key>version</key>
               <string>%version%</string>
               <key>pkgtype</key>
